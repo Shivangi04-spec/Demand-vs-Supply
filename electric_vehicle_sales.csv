@@ -1,0 +1,577 @@
+date,state,vehicle_category,electric_vehicles_sold,total_vehicles_sold
+2022-01-01,Maharashtra,2-Wheelers,806,12270
+2022-01-01,Maharashtra,4-Wheelers,636,10390
+2022-01-01,Karnataka,2-Wheelers,878,16964
+2022-01-01,Karnataka,4-Wheelers,235,11265
+2022-01-01,Delhi,2-Wheelers,397,9426
+2022-01-01,Delhi,4-Wheelers,866,16636
+2022-01-01,Tamil Nadu,2-Wheelers,152,13322
+2022-01-01,Tamil Nadu,4-Wheelers,349,5769
+2022-01-01,Gujarat,2-Wheelers,120,11949
+2022-01-01,Gujarat,4-Wheelers,229,10051
+2022-01-01,Rajasthan,2-Wheelers,504,9555
+2022-01-01,Rajasthan,4-Wheelers,458,11396
+2022-01-01,Uttar Pradesh,2-Wheelers,721,13666
+2022-01-01,Uttar Pradesh,4-Wheelers,170,12849
+2022-01-01,West Bengal,2-Wheelers,276,7747
+2022-01-01,West Bengal,4-Wheelers,84,5189
+2022-02-01,Maharashtra,2-Wheelers,191,8005
+2022-02-01,Maharashtra,4-Wheelers,1003,12734
+2022-02-01,Karnataka,2-Wheelers,86,6528
+2022-02-01,Karnataka,4-Wheelers,512,8890
+2022-02-01,Delhi,2-Wheelers,234,16080
+2022-02-01,Delhi,4-Wheelers,1186,15627
+2022-02-01,Tamil Nadu,2-Wheelers,1015,15253
+2022-02-01,Tamil Nadu,4-Wheelers,178,16016
+2022-02-01,Gujarat,2-Wheelers,697,12041
+2022-02-01,Gujarat,4-Wheelers,606,10486
+2022-02-01,Rajasthan,2-Wheelers,1075,15748
+2022-02-01,Rajasthan,4-Wheelers,974,13226
+2022-02-01,Uttar Pradesh,2-Wheelers,344,15147
+2022-02-01,Uttar Pradesh,4-Wheelers,399,12555
+2022-02-01,West Bengal,2-Wheelers,408,16653
+2022-02-01,West Bengal,4-Wheelers,202,8843
+2022-03-01,Maharashtra,2-Wheelers,1240,17990
+2022-03-01,Maharashtra,4-Wheelers,808,10675
+2022-03-01,Karnataka,2-Wheelers,1135,15173
+2022-03-01,Karnataka,4-Wheelers,594,18103
+2022-03-01,Delhi,2-Wheelers,299,12629
+2022-03-01,Delhi,4-Wheelers,464,6016
+2022-03-01,Tamil Nadu,2-Wheelers,479,12892
+2022-03-01,Tamil Nadu,4-Wheelers,646,13529
+2022-03-01,Gujarat,2-Wheelers,345,9887
+2022-03-01,Gujarat,4-Wheelers,517,9859
+2022-03-01,Rajasthan,2-Wheelers,271,13684
+2022-03-01,Rajasthan,4-Wheelers,152,7062
+2022-03-01,Uttar Pradesh,2-Wheelers,515,13006
+2022-03-01,Uttar Pradesh,4-Wheelers,440,18440
+2022-03-01,West Bengal,2-Wheelers,161,14687
+2022-03-01,West Bengal,4-Wheelers,631,10618
+2022-04-01,Maharashtra,2-Wheelers,1240,18986
+2022-04-01,Maharashtra,4-Wheelers,268,17666
+2022-04-01,Karnataka,2-Wheelers,859,15470
+2022-04-01,Karnataka,4-Wheelers,570,8099
+2022-04-01,Delhi,2-Wheelers,794,19151
+2022-04-01,Delhi,4-Wheelers,117,8104
+2022-04-01,Tamil Nadu,2-Wheelers,423,7454
+2022-04-01,Tamil Nadu,4-Wheelers,854,13996
+2022-04-01,Gujarat,2-Wheelers,560,19183
+2022-04-01,Gujarat,4-Wheelers,635,14762
+2022-04-01,Rajasthan,2-Wheelers,1556,19948
+2022-04-01,Rajasthan,4-Wheelers,1004,15882
+2022-04-01,Uttar Pradesh,2-Wheelers,328,12385
+2022-04-01,Uttar Pradesh,4-Wheelers,788,17685
+2022-04-01,West Bengal,2-Wheelers,566,9488
+2022-04-01,West Bengal,4-Wheelers,129,10977
+2022-05-01,Maharashtra,2-Wheelers,156,6484
+2022-05-01,Maharashtra,4-Wheelers,319,5863
+2022-05-01,Karnataka,2-Wheelers,679,13755
+2022-05-01,Karnataka,4-Wheelers,810,11019
+2022-05-01,Delhi,2-Wheelers,657,12574
+2022-05-01,Delhi,4-Wheelers,419,6678
+2022-05-01,Tamil Nadu,2-Wheelers,460,6059
+2022-05-01,Tamil Nadu,4-Wheelers,874,14914
+2022-05-01,Gujarat,2-Wheelers,819,10915
+2022-05-01,Gujarat,4-Wheelers,610,19892
+2022-05-01,Rajasthan,2-Wheelers,1153,16252
+2022-05-01,Rajasthan,4-Wheelers,463,18339
+2022-05-01,Uttar Pradesh,2-Wheelers,1054,14555
+2022-05-01,Uttar Pradesh,4-Wheelers,341,10450
+2022-05-01,West Bengal,2-Wheelers,1107,15230
+2022-05-01,West Bengal,4-Wheelers,1211,16494
+2022-06-01,Maharashtra,2-Wheelers,485,18696
+2022-06-01,Maharashtra,4-Wheelers,172,17221
+2022-06-01,Karnataka,2-Wheelers,1282,18260
+2022-06-01,Karnataka,4-Wheelers,269,12526
+2022-06-01,Delhi,2-Wheelers,412,10530
+2022-06-01,Delhi,4-Wheelers,511,8748
+2022-06-01,Tamil Nadu,2-Wheelers,623,18545
+2022-06-01,Tamil Nadu,4-Wheelers,152,6998
+2022-06-01,Gujarat,2-Wheelers,784,16935
+2022-06-01,Gujarat,4-Wheelers,317,8304
+2022-06-01,Rajasthan,2-Wheelers,534,6853
+2022-06-01,Rajasthan,4-Wheelers,486,17851
+2022-06-01,Uttar Pradesh,2-Wheelers,996,16649
+2022-06-01,Uttar Pradesh,4-Wheelers,198,6636
+2022-06-01,West Bengal,2-Wheelers,468,16344
+2022-06-01,West Bengal,4-Wheelers,781,17289
+2022-07-01,Maharashtra,2-Wheelers,232,18877
+2022-07-01,Maharashtra,4-Wheelers,798,10855
+2022-07-01,Karnataka,2-Wheelers,960,16666
+2022-07-01,Karnataka,4-Wheelers,450,10172
+2022-07-01,Delhi,2-Wheelers,525,10791
+2022-07-01,Delhi,4-Wheelers,1117,19582
+2022-07-01,Tamil Nadu,2-Wheelers,186,5202
+2022-07-01,Tamil Nadu,4-Wheelers,1078,17688
+2022-07-01,Gujarat,2-Wheelers,314,7327
+2022-07-01,Gujarat,4-Wheelers,694,12777
+2022-07-01,Rajasthan,2-Wheelers,465,6930
+2022-07-01,Rajasthan,4-Wheelers,772,11287
+2022-07-01,Uttar Pradesh,2-Wheelers,653,14339
+2022-07-01,Uttar Pradesh,4-Wheelers,96,7511
+2022-07-01,West Bengal,2-Wheelers,185,5659
+2022-07-01,West Bengal,4-Wheelers,214,19243
+2022-08-01,Maharashtra,2-Wheelers,465,6986
+2022-08-01,Maharashtra,4-Wheelers,905,16411
+2022-08-01,Karnataka,2-Wheelers,518,6843
+2022-08-01,Karnataka,4-Wheelers,257,6959
+2022-08-01,Delhi,2-Wheelers,506,7385
+2022-08-01,Delhi,4-Wheelers,230,6802
+2022-08-01,Tamil Nadu,2-Wheelers,286,11616
+2022-08-01,Tamil Nadu,4-Wheelers,752,10534
+2022-08-01,Gujarat,2-Wheelers,491,18922
+2022-08-01,Gujarat,4-Wheelers,758,11287
+2022-08-01,Rajasthan,2-Wheelers,655,14208
+2022-08-01,Rajasthan,4-Wheelers,489,18168
+2022-08-01,Uttar Pradesh,2-Wheelers,808,10423
+2022-08-01,Uttar Pradesh,4-Wheelers,697,9548
+2022-08-01,West Bengal,2-Wheelers,401,17282
+2022-08-01,West Bengal,4-Wheelers,427,12400
+2022-09-01,Maharashtra,2-Wheelers,528,7255
+2022-09-01,Maharashtra,4-Wheelers,432,11295
+2022-09-01,Karnataka,2-Wheelers,817,14888
+2022-09-01,Karnataka,4-Wheelers,1349,17874
+2022-09-01,Delhi,2-Wheelers,768,10539
+2022-09-01,Delhi,4-Wheelers,866,17115
+2022-09-01,Tamil Nadu,2-Wheelers,280,16375
+2022-09-01,Tamil Nadu,4-Wheelers,398,5098
+2022-09-01,Gujarat,2-Wheelers,169,7961
+2022-09-01,Gujarat,4-Wheelers,414,9433
+2022-09-01,Rajasthan,2-Wheelers,913,16426
+2022-09-01,Rajasthan,4-Wheelers,423,18992
+2022-09-01,Uttar Pradesh,2-Wheelers,284,10699
+2022-09-01,Uttar Pradesh,4-Wheelers,326,14492
+2022-09-01,West Bengal,2-Wheelers,816,14719
+2022-09-01,West Bengal,4-Wheelers,1115,18446
+2022-10-01,Maharashtra,2-Wheelers,484,9735
+2022-10-01,Maharashtra,4-Wheelers,435,9555
+2022-10-01,Karnataka,2-Wheelers,507,17757
+2022-10-01,Karnataka,4-Wheelers,610,11893
+2022-10-01,Delhi,2-Wheelers,734,19565
+2022-10-01,Delhi,4-Wheelers,1151,15677
+2022-10-01,Tamil Nadu,2-Wheelers,1270,19362
+2022-10-01,Tamil Nadu,4-Wheelers,545,9893
+2022-10-01,Gujarat,2-Wheelers,534,12022
+2022-10-01,Gujarat,4-Wheelers,463,17740
+2022-10-01,Rajasthan,2-Wheelers,415,14007
+2022-10-01,Rajasthan,4-Wheelers,615,9642
+2022-10-01,Uttar Pradesh,2-Wheelers,283,12679
+2022-10-01,Uttar Pradesh,4-Wheelers,619,14435
+2022-10-01,West Bengal,2-Wheelers,449,6069
+2022-10-01,West Bengal,4-Wheelers,1211,19434
+2022-11-01,Maharashtra,2-Wheelers,454,6060
+2022-11-01,Maharashtra,4-Wheelers,965,19832
+2022-11-01,Karnataka,2-Wheelers,434,5606
+2022-11-01,Karnataka,4-Wheelers,154,10088
+2022-11-01,Delhi,2-Wheelers,572,15492
+2022-11-01,Delhi,4-Wheelers,319,11102
+2022-11-01,Tamil Nadu,2-Wheelers,183,8394
+2022-11-01,Tamil Nadu,4-Wheelers,256,6816
+2022-11-01,Gujarat,2-Wheelers,687,11709
+2022-11-01,Gujarat,4-Wheelers,102,6895
+2022-11-01,Rajasthan,2-Wheelers,950,17913
+2022-11-01,Rajasthan,4-Wheelers,564,16093
+2022-11-01,Uttar Pradesh,2-Wheelers,592,12806
+2022-11-01,Uttar Pradesh,4-Wheelers,208,6409
+2022-11-01,West Bengal,2-Wheelers,962,16367
+2022-11-01,West Bengal,4-Wheelers,616,17533
+2022-12-01,Maharashtra,2-Wheelers,325,10596
+2022-12-01,Maharashtra,4-Wheelers,369,5537
+2022-12-01,Karnataka,2-Wheelers,961,18208
+2022-12-01,Karnataka,4-Wheelers,548,11971
+2022-12-01,Delhi,2-Wheelers,700,12992
+2022-12-01,Delhi,4-Wheelers,960,17307
+2022-12-01,Tamil Nadu,2-Wheelers,440,11655
+2022-12-01,Tamil Nadu,4-Wheelers,1149,15893
+2022-12-01,Gujarat,2-Wheelers,138,11614
+2022-12-01,Gujarat,4-Wheelers,737,18121
+2022-12-01,Rajasthan,2-Wheelers,189,15174
+2022-12-01,Rajasthan,4-Wheelers,352,16928
+2022-12-01,Uttar Pradesh,2-Wheelers,494,16453
+2022-12-01,Uttar Pradesh,4-Wheelers,804,11457
+2022-12-01,West Bengal,2-Wheelers,247,19640
+2022-12-01,West Bengal,4-Wheelers,566,18125
+2023-01-01,Maharashtra,2-Wheelers,246,7491
+2023-01-01,Maharashtra,4-Wheelers,1252,19599
+2023-01-01,Karnataka,2-Wheelers,624,8051
+2023-01-01,Karnataka,4-Wheelers,163,10222
+2023-01-01,Delhi,2-Wheelers,138,5876
+2023-01-01,Delhi,4-Wheelers,539,9142
+2023-01-01,Tamil Nadu,2-Wheelers,734,12079
+2023-01-01,Tamil Nadu,4-Wheelers,1367,17556
+2023-01-01,Gujarat,2-Wheelers,600,18417
+2023-01-01,Gujarat,4-Wheelers,369,9752
+2023-01-01,Rajasthan,2-Wheelers,777,19098
+2023-01-01,Rajasthan,4-Wheelers,530,19262
+2023-01-01,Uttar Pradesh,2-Wheelers,208,13308
+2023-01-01,Uttar Pradesh,4-Wheelers,361,6150
+2023-01-01,West Bengal,2-Wheelers,199,14204
+2023-01-01,West Bengal,4-Wheelers,375,17921
+2023-02-01,Maharashtra,2-Wheelers,429,16041
+2023-02-01,Maharashtra,4-Wheelers,614,10237
+2023-02-01,Karnataka,2-Wheelers,1340,17775
+2023-02-01,Karnataka,4-Wheelers,1397,18184
+2023-02-01,Delhi,2-Wheelers,507,9070
+2023-02-01,Delhi,4-Wheelers,294,5580
+2023-02-01,Tamil Nadu,2-Wheelers,206,15486
+2023-02-01,Tamil Nadu,4-Wheelers,322,9249
+2023-02-01,Gujarat,2-Wheelers,336,18284
+2023-02-01,Gujarat,4-Wheelers,299,16548
+2023-02-01,Rajasthan,2-Wheelers,169,10188
+2023-02-01,Rajasthan,4-Wheelers,499,7141
+2023-02-01,Uttar Pradesh,2-Wheelers,361,16251
+2023-02-01,Uttar Pradesh,4-Wheelers,272,16151
+2023-02-01,West Bengal,2-Wheelers,497,7479
+2023-02-01,West Bengal,4-Wheelers,328,14827
+2023-03-01,Maharashtra,2-Wheelers,829,14949
+2023-03-01,Maharashtra,4-Wheelers,577,10881
+2023-03-01,Karnataka,2-Wheelers,221,7849
+2023-03-01,Karnataka,4-Wheelers,896,11905
+2023-03-01,Delhi,2-Wheelers,1036,14823
+2023-03-01,Delhi,4-Wheelers,841,14540
+2023-03-01,Tamil Nadu,2-Wheelers,243,16279
+2023-03-01,Tamil Nadu,4-Wheelers,827,10878
+2023-03-01,Gujarat,2-Wheelers,768,14087
+2023-03-01,Gujarat,4-Wheelers,294,5851
+2023-03-01,Rajasthan,2-Wheelers,593,11833
+2023-03-01,Rajasthan,4-Wheelers,621,14760
+2023-03-01,Uttar Pradesh,2-Wheelers,521,7738
+2023-03-01,Uttar Pradesh,4-Wheelers,384,10387
+2023-03-01,West Bengal,2-Wheelers,585,10536
+2023-03-01,West Bengal,4-Wheelers,143,6066
+2023-04-01,Maharashtra,2-Wheelers,391,15636
+2023-04-01,Maharashtra,4-Wheelers,94,8373
+2023-04-01,Karnataka,2-Wheelers,838,15738
+2023-04-01,Karnataka,4-Wheelers,239,15966
+2023-04-01,Delhi,2-Wheelers,516,13967
+2023-04-01,Delhi,4-Wheelers,501,14817
+2023-04-01,Tamil Nadu,2-Wheelers,395,13306
+2023-04-01,Tamil Nadu,4-Wheelers,483,8267
+2023-04-01,Gujarat,2-Wheelers,580,10745
+2023-04-01,Gujarat,4-Wheelers,68,5412
+2023-04-01,Rajasthan,2-Wheelers,379,5728
+2023-04-01,Rajasthan,4-Wheelers,773,16000
+2023-04-01,Uttar Pradesh,2-Wheelers,687,10988
+2023-04-01,Uttar Pradesh,4-Wheelers,982,19527
+2023-04-01,West Bengal,2-Wheelers,238,6122
+2023-04-01,West Bengal,4-Wheelers,277,10073
+2023-05-01,Maharashtra,2-Wheelers,241,7143
+2023-05-01,Maharashtra,4-Wheelers,609,12357
+2023-05-01,Karnataka,2-Wheelers,682,17043
+2023-05-01,Karnataka,4-Wheelers,657,10644
+2023-05-01,Delhi,2-Wheelers,136,7914
+2023-05-01,Delhi,4-Wheelers,880,18584
+2023-05-01,Tamil Nadu,2-Wheelers,935,13787
+2023-05-01,Tamil Nadu,4-Wheelers,196,6365
+2023-05-01,Gujarat,2-Wheelers,453,12186
+2023-05-01,Gujarat,4-Wheelers,415,5395
+2023-05-01,Rajasthan,2-Wheelers,214,13082
+2023-05-01,Rajasthan,4-Wheelers,577,7502
+2023-05-01,Uttar Pradesh,2-Wheelers,595,7782
+2023-05-01,Uttar Pradesh,4-Wheelers,442,9946
+2023-05-01,West Bengal,2-Wheelers,551,13335
+2023-05-01,West Bengal,4-Wheelers,639,12266
+2023-06-01,Maharashtra,2-Wheelers,401,16130
+2023-06-01,Maharashtra,4-Wheelers,564,8636
+2023-06-01,Karnataka,2-Wheelers,283,15808
+2023-06-01,Karnataka,4-Wheelers,573,12860
+2023-06-01,Delhi,2-Wheelers,1289,16174
+2023-06-01,Delhi,4-Wheelers,397,9729
+2023-06-01,Tamil Nadu,2-Wheelers,498,10334
+2023-06-01,Tamil Nadu,4-Wheelers,236,13010
+2023-06-01,Gujarat,2-Wheelers,682,11731
+2023-06-01,Gujarat,4-Wheelers,317,5953
+2023-06-01,Rajasthan,2-Wheelers,1134,16516
+2023-06-01,Rajasthan,4-Wheelers,607,10293
+2023-06-01,Uttar Pradesh,2-Wheelers,427,11313
+2023-06-01,Uttar Pradesh,4-Wheelers,709,11938
+2023-06-01,West Bengal,2-Wheelers,300,6540
+2023-06-01,West Bengal,4-Wheelers,833,10541
+2023-07-01,Maharashtra,2-Wheelers,1324,18807
+2023-07-01,Maharashtra,4-Wheelers,425,6365
+2023-07-01,Karnataka,2-Wheelers,1007,13702
+2023-07-01,Karnataka,4-Wheelers,396,6324
+2023-07-01,Delhi,2-Wheelers,484,8141
+2023-07-01,Delhi,4-Wheelers,438,6810
+2023-07-01,Tamil Nadu,2-Wheelers,611,10301
+2023-07-01,Tamil Nadu,4-Wheelers,1021,13905
+2023-07-01,Gujarat,2-Wheelers,700,17326
+2023-07-01,Gujarat,4-Wheelers,100,9268
+2023-07-01,Rajasthan,2-Wheelers,721,14435
+2023-07-01,Rajasthan,4-Wheelers,347,18971
+2023-07-01,Uttar Pradesh,2-Wheelers,1224,18116
+2023-07-01,Uttar Pradesh,4-Wheelers,942,15150
+2023-07-01,West Bengal,2-Wheelers,404,15188
+2023-07-01,West Bengal,4-Wheelers,199,5504
+2023-08-01,Maharashtra,2-Wheelers,262,16632
+2023-08-01,Maharashtra,4-Wheelers,152,5928
+2023-08-01,Karnataka,2-Wheelers,339,5133
+2023-08-01,Karnataka,4-Wheelers,1399,17972
+2023-08-01,Delhi,2-Wheelers,223,6852
+2023-08-01,Delhi,4-Wheelers,430,9175
+2023-08-01,Tamil Nadu,2-Wheelers,1300,17490
+2023-08-01,Tamil Nadu,4-Wheelers,925,18987
+2023-08-01,Gujarat,2-Wheelers,287,18843
+2023-08-01,Gujarat,4-Wheelers,604,11190
+2023-08-01,Rajasthan,2-Wheelers,325,10645
+2023-08-01,Rajasthan,4-Wheelers,462,8584
+2023-08-01,Uttar Pradesh,2-Wheelers,481,13053
+2023-08-01,Uttar Pradesh,4-Wheelers,180,13662
+2023-08-01,West Bengal,2-Wheelers,1412,18323
+2023-08-01,West Bengal,4-Wheelers,1158,16023
+2023-09-01,Maharashtra,2-Wheelers,283,16211
+2023-09-01,Maharashtra,4-Wheelers,278,9468
+2023-09-01,Karnataka,2-Wheelers,1031,18659
+2023-09-01,Karnataka,4-Wheelers,302,8719
+2023-09-01,Delhi,2-Wheelers,85,5539
+2023-09-01,Delhi,4-Wheelers,488,17328
+2023-09-01,Tamil Nadu,2-Wheelers,650,11042
+2023-09-01,Tamil Nadu,4-Wheelers,364,12312
+2023-09-01,Gujarat,2-Wheelers,745,11132
+2023-09-01,Gujarat,4-Wheelers,225,7779
+2023-09-01,Rajasthan,2-Wheelers,1191,16148
+2023-09-01,Rajasthan,4-Wheelers,631,8324
+2023-09-01,Uttar Pradesh,2-Wheelers,731,12026
+2023-09-01,Uttar Pradesh,4-Wheelers,508,6838
+2023-09-01,West Bengal,2-Wheelers,377,5009
+2023-09-01,West Bengal,4-Wheelers,603,12409
+2023-10-01,Maharashtra,2-Wheelers,119,10124
+2023-10-01,Maharashtra,4-Wheelers,967,15016
+2023-10-01,Karnataka,2-Wheelers,569,7193
+2023-10-01,Karnataka,4-Wheelers,709,19512
+2023-10-01,Delhi,2-Wheelers,456,12449
+2023-10-01,Delhi,4-Wheelers,607,8925
+2023-10-01,Tamil Nadu,2-Wheelers,671,9784
+2023-10-01,Tamil Nadu,4-Wheelers,83,6633
+2023-10-01,Gujarat,2-Wheelers,399,13702
+2023-10-01,Gujarat,4-Wheelers,201,13175
+2023-10-01,Rajasthan,2-Wheelers,1188,17763
+2023-10-01,Rajasthan,4-Wheelers,1185,14860
+2023-10-01,Uttar Pradesh,2-Wheelers,329,6460
+2023-10-01,Uttar Pradesh,4-Wheelers,657,8636
+2023-10-01,West Bengal,2-Wheelers,250,9178
+2023-10-01,West Bengal,4-Wheelers,298,12245
+2023-11-01,Maharashtra,2-Wheelers,541,7048
+2023-11-01,Maharashtra,4-Wheelers,140,5716
+2023-11-01,Karnataka,2-Wheelers,544,9544
+2023-11-01,Karnataka,4-Wheelers,199,15015
+2023-11-01,Delhi,2-Wheelers,348,19430
+2023-11-01,Delhi,4-Wheelers,874,19489
+2023-11-01,Tamil Nadu,2-Wheelers,1135,17725
+2023-11-01,Tamil Nadu,4-Wheelers,541,17154
+2023-11-01,Gujarat,2-Wheelers,738,15176
+2023-11-01,Gujarat,4-Wheelers,219,13580
+2023-11-01,Rajasthan,2-Wheelers,377,9858
+2023-11-01,Rajasthan,4-Wheelers,423,9719
+2023-11-01,Uttar Pradesh,2-Wheelers,1069,16470
+2023-11-01,Uttar Pradesh,4-Wheelers,1018,17173
+2023-11-01,West Bengal,2-Wheelers,697,9530
+2023-11-01,West Bengal,4-Wheelers,1419,18051
+2023-12-01,Maharashtra,2-Wheelers,744,14521
+2023-12-01,Maharashtra,4-Wheelers,583,11941
+2023-12-01,Karnataka,2-Wheelers,1148,15674
+2023-12-01,Karnataka,4-Wheelers,305,6331
+2023-12-01,Delhi,2-Wheelers,820,12648
+2023-12-01,Delhi,4-Wheelers,312,10115
+2023-12-01,Tamil Nadu,2-Wheelers,575,8177
+2023-12-01,Tamil Nadu,4-Wheelers,472,7180
+2023-12-01,Gujarat,2-Wheelers,384,5137
+2023-12-01,Gujarat,4-Wheelers,666,10449
+2023-12-01,Rajasthan,2-Wheelers,462,10971
+2023-12-01,Rajasthan,4-Wheelers,843,15785
+2023-12-01,Uttar Pradesh,2-Wheelers,348,10569
+2023-12-01,Uttar Pradesh,4-Wheelers,445,8818
+2023-12-01,West Bengal,2-Wheelers,263,17234
+2023-12-01,West Bengal,4-Wheelers,243,5760
+2024-01-01,Maharashtra,2-Wheelers,427,11238
+2024-01-01,Maharashtra,4-Wheelers,605,11031
+2024-01-01,Karnataka,2-Wheelers,1036,17647
+2024-01-01,Karnataka,4-Wheelers,980,13472
+2024-01-01,Delhi,2-Wheelers,380,8266
+2024-01-01,Delhi,4-Wheelers,125,5671
+2024-01-01,Tamil Nadu,2-Wheelers,302,11777
+2024-01-01,Tamil Nadu,4-Wheelers,282,12956
+2024-01-01,Gujarat,2-Wheelers,614,17891
+2024-01-01,Gujarat,4-Wheelers,189,11677
+2024-01-01,Rajasthan,2-Wheelers,844,19980
+2024-01-01,Rajasthan,4-Wheelers,536,7393
+2024-01-01,Uttar Pradesh,2-Wheelers,685,15160
+2024-01-01,Uttar Pradesh,4-Wheelers,621,19124
+2024-01-01,West Bengal,2-Wheelers,787,11937
+2024-01-01,West Bengal,4-Wheelers,595,10240
+2024-02-01,Maharashtra,2-Wheelers,1306,18367
+2024-02-01,Maharashtra,4-Wheelers,286,7878
+2024-02-01,Karnataka,2-Wheelers,277,9432
+2024-02-01,Karnataka,4-Wheelers,295,18568
+2024-02-01,Delhi,2-Wheelers,439,19178
+2024-02-01,Delhi,4-Wheelers,758,15958
+2024-02-01,Tamil Nadu,2-Wheelers,221,5055
+2024-02-01,Tamil Nadu,4-Wheelers,1122,17761
+2024-02-01,Gujarat,2-Wheelers,301,7125
+2024-02-01,Gujarat,4-Wheelers,77,5364
+2024-02-01,Rajasthan,2-Wheelers,359,18623
+2024-02-01,Rajasthan,4-Wheelers,735,10122
+2024-02-01,Uttar Pradesh,2-Wheelers,487,7797
+2024-02-01,Uttar Pradesh,4-Wheelers,114,6531
+2024-02-01,West Bengal,2-Wheelers,440,12673
+2024-02-01,West Bengal,4-Wheelers,186,6906
+2024-03-01,Maharashtra,2-Wheelers,810,13152
+2024-03-01,Maharashtra,4-Wheelers,174,15267
+2024-03-01,Karnataka,2-Wheelers,480,6976
+2024-03-01,Karnataka,4-Wheelers,369,11229
+2024-03-01,Delhi,2-Wheelers,696,9632
+2024-03-01,Delhi,4-Wheelers,711,16475
+2024-03-01,Tamil Nadu,2-Wheelers,819,12561
+2024-03-01,Tamil Nadu,4-Wheelers,668,15348
+2024-03-01,Gujarat,2-Wheelers,541,11371
+2024-03-01,Gujarat,4-Wheelers,949,19369
+2024-03-01,Rajasthan,2-Wheelers,691,17199
+2024-03-01,Rajasthan,4-Wheelers,428,11738
+2024-03-01,Uttar Pradesh,2-Wheelers,561,15852
+2024-03-01,Uttar Pradesh,4-Wheelers,546,10401
+2024-03-01,West Bengal,2-Wheelers,583,16706
+2024-03-01,West Bengal,4-Wheelers,194,5876
+2024-04-01,Maharashtra,2-Wheelers,442,16640
+2024-04-01,Maharashtra,4-Wheelers,409,15901
+2024-04-01,Karnataka,2-Wheelers,179,6605
+2024-04-01,Karnataka,4-Wheelers,1095,15755
+2024-04-01,Delhi,2-Wheelers,255,8517
+2024-04-01,Delhi,4-Wheelers,262,18918
+2024-04-01,Tamil Nadu,2-Wheelers,224,14352
+2024-04-01,Tamil Nadu,4-Wheelers,151,13434
+2024-04-01,Gujarat,2-Wheelers,734,9324
+2024-04-01,Gujarat,4-Wheelers,752,10342
+2024-04-01,Rajasthan,2-Wheelers,1063,13659
+2024-04-01,Rajasthan,4-Wheelers,136,13195
+2024-04-01,Uttar Pradesh,2-Wheelers,143,5117
+2024-04-01,Uttar Pradesh,4-Wheelers,457,7551
+2024-04-01,West Bengal,2-Wheelers,1494,19909
+2024-04-01,West Bengal,4-Wheelers,277,5846
+2024-05-01,Maharashtra,2-Wheelers,1287,18746
+2024-05-01,Maharashtra,4-Wheelers,437,18956
+2024-05-01,Karnataka,2-Wheelers,856,14333
+2024-05-01,Karnataka,4-Wheelers,633,13915
+2024-05-01,Delhi,2-Wheelers,433,9208
+2024-05-01,Delhi,4-Wheelers,371,7048
+2024-05-01,Tamil Nadu,2-Wheelers,283,17607
+2024-05-01,Tamil Nadu,4-Wheelers,143,6917
+2024-05-01,Gujarat,2-Wheelers,566,11988
+2024-05-01,Gujarat,4-Wheelers,313,8744
+2024-05-01,Rajasthan,2-Wheelers,295,15231
+2024-05-01,Rajasthan,4-Wheelers,534,11038
+2024-05-01,Uttar Pradesh,2-Wheelers,392,12041
+2024-05-01,Uttar Pradesh,4-Wheelers,273,16905
+2024-05-01,West Bengal,2-Wheelers,365,6342
+2024-05-01,West Bengal,4-Wheelers,142,7832
+2024-06-01,Maharashtra,2-Wheelers,694,16150
+2024-06-01,Maharashtra,4-Wheelers,999,15230
+2024-06-01,Karnataka,2-Wheelers,1074,14310
+2024-06-01,Karnataka,4-Wheelers,1222,19653
+2024-06-01,Delhi,2-Wheelers,283,15161
+2024-06-01,Delhi,4-Wheelers,1076,13567
+2024-06-01,Tamil Nadu,2-Wheelers,279,7635
+2024-06-01,Tamil Nadu,4-Wheelers,467,7560
+2024-06-01,Gujarat,2-Wheelers,215,16157
+2024-06-01,Gujarat,4-Wheelers,207,10468
+2024-06-01,Rajasthan,2-Wheelers,879,14064
+2024-06-01,Rajasthan,4-Wheelers,410,19139
+2024-06-01,Uttar Pradesh,2-Wheelers,226,9820
+2024-06-01,Uttar Pradesh,4-Wheelers,446,7898
+2024-06-01,West Bengal,2-Wheelers,925,12577
+2024-06-01,West Bengal,4-Wheelers,399,5600
+2024-07-01,Maharashtra,2-Wheelers,412,7136
+2024-07-01,Maharashtra,4-Wheelers,613,15055
+2024-07-01,Karnataka,2-Wheelers,1225,16789
+2024-07-01,Karnataka,4-Wheelers,398,12804
+2024-07-01,Delhi,2-Wheelers,412,10142
+2024-07-01,Delhi,4-Wheelers,372,14184
+2024-07-01,Tamil Nadu,2-Wheelers,233,6248
+2024-07-01,Tamil Nadu,4-Wheelers,434,9033
+2024-07-01,Gujarat,2-Wheelers,226,8687
+2024-07-01,Gujarat,4-Wheelers,296,16302
+2024-07-01,Rajasthan,2-Wheelers,358,10765
+2024-07-01,Rajasthan,4-Wheelers,207,6202
+2024-07-01,Uttar Pradesh,2-Wheelers,228,10567
+2024-07-01,Uttar Pradesh,4-Wheelers,573,10742
+2024-07-01,West Bengal,2-Wheelers,942,15227
+2024-07-01,West Bengal,4-Wheelers,386,5922
+2024-08-01,Maharashtra,2-Wheelers,989,15789
+2024-08-01,Maharashtra,4-Wheelers,445,16260
+2024-08-01,Karnataka,2-Wheelers,119,5950
+2024-08-01,Karnataka,4-Wheelers,361,7243
+2024-08-01,Delhi,2-Wheelers,686,9612
+2024-08-01,Delhi,4-Wheelers,277,16104
+2024-08-01,Tamil Nadu,2-Wheelers,195,11028
+2024-08-01,Tamil Nadu,4-Wheelers,477,11371
+2024-08-01,Gujarat,2-Wheelers,580,12863
+2024-08-01,Gujarat,4-Wheelers,178,8719
+2024-08-01,Rajasthan,2-Wheelers,748,19382
+2024-08-01,Rajasthan,4-Wheelers,528,8756
+2024-08-01,Uttar Pradesh,2-Wheelers,264,5094
+2024-08-01,Uttar Pradesh,4-Wheelers,726,15147
+2024-08-01,West Bengal,2-Wheelers,780,15026
+2024-08-01,West Bengal,4-Wheelers,244,10779
+2024-09-01,Maharashtra,2-Wheelers,650,19153
+2024-09-01,Maharashtra,4-Wheelers,624,16397
+2024-09-01,Karnataka,2-Wheelers,175,5814
+2024-09-01,Karnataka,4-Wheelers,281,13554
+2024-09-01,Delhi,2-Wheelers,303,15380
+2024-09-01,Delhi,4-Wheelers,869,16473
+2024-09-01,Tamil Nadu,2-Wheelers,777,12790
+2024-09-01,Tamil Nadu,4-Wheelers,1198,15922
+2024-09-01,Gujarat,2-Wheelers,702,9451
+2024-09-01,Gujarat,4-Wheelers,187,16127
+2024-09-01,Rajasthan,2-Wheelers,105,5126
+2024-09-01,Rajasthan,4-Wheelers,499,13795
+2024-09-01,Uttar Pradesh,2-Wheelers,437,11024
+2024-09-01,Uttar Pradesh,4-Wheelers,210,12196
+2024-09-01,West Bengal,2-Wheelers,625,8368
+2024-09-01,West Bengal,4-Wheelers,348,18718
+2024-10-01,Maharashtra,2-Wheelers,847,10732
+2024-10-01,Maharashtra,4-Wheelers,153,6645
+2024-10-01,Karnataka,2-Wheelers,597,8030
+2024-10-01,Karnataka,4-Wheelers,217,6854
+2024-10-01,Delhi,2-Wheelers,591,11514
+2024-10-01,Delhi,4-Wheelers,281,7708
+2024-10-01,Tamil Nadu,2-Wheelers,486,14524
+2024-10-01,Tamil Nadu,4-Wheelers,554,8507
+2024-10-01,Gujarat,2-Wheelers,328,18224
+2024-10-01,Gujarat,4-Wheelers,932,19579
+2024-10-01,Rajasthan,2-Wheelers,1142,15314
+2024-10-01,Rajasthan,4-Wheelers,448,13070
+2024-10-01,Uttar Pradesh,2-Wheelers,1011,13609
+2024-10-01,Uttar Pradesh,4-Wheelers,303,11783
+2024-10-01,West Bengal,2-Wheelers,736,9971
+2024-10-01,West Bengal,4-Wheelers,138,6205
+2024-11-01,Maharashtra,2-Wheelers,150,6990
+2024-11-01,Maharashtra,4-Wheelers,634,8572
+2024-11-01,Karnataka,2-Wheelers,731,11320
+2024-11-01,Karnataka,4-Wheelers,992,18290
+2024-11-01,Delhi,2-Wheelers,383,15395
+2024-11-01,Delhi,4-Wheelers,366,16312
+2024-11-01,Tamil Nadu,2-Wheelers,774,18395
+2024-11-01,Tamil Nadu,4-Wheelers,360,9243
+2024-11-01,Gujarat,2-Wheelers,940,19811
+2024-11-01,Gujarat,4-Wheelers,843,18671
+2024-11-01,Rajasthan,2-Wheelers,474,14984
+2024-11-01,Rajasthan,4-Wheelers,886,14181
+2024-11-01,Uttar Pradesh,2-Wheelers,861,13058
+2024-11-01,Uttar Pradesh,4-Wheelers,403,16581
+2024-11-01,West Bengal,2-Wheelers,834,15524
+2024-11-01,West Bengal,4-Wheelers,632,14692
+2024-12-01,Maharashtra,2-Wheelers,853,16687
+2024-12-01,Maharashtra,4-Wheelers,370,5768
+2024-12-01,Karnataka,2-Wheelers,758,16249
+2024-12-01,Karnataka,4-Wheelers,440,10083
+2024-12-01,Delhi,2-Wheelers,810,16485
+2024-12-01,Delhi,4-Wheelers,170,9926
+2024-12-01,Tamil Nadu,2-Wheelers,586,8335
+2024-12-01,Tamil Nadu,4-Wheelers,817,13038
+2024-12-01,Gujarat,2-Wheelers,285,9873
+2024-12-01,Gujarat,4-Wheelers,707,15093
+2024-12-01,Rajasthan,2-Wheelers,203,17256
+2024-12-01,Rajasthan,4-Wheelers,869,12643
+2024-12-01,Uttar Pradesh,2-Wheelers,474,8462
+2024-12-01,Uttar Pradesh,4-Wheelers,283,5832
+2024-12-01,West Bengal,2-Wheelers,286,10954
+2024-12-01,West Bengal,4-Wheelers,711,15682
